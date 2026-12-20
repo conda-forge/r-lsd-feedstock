@@ -3,7 +3,7 @@
 
 package:
   name: r-lsd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7553ce29985045849479f2a193cb95bda8172c9d515641e8d9c37db8186deb9e
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
